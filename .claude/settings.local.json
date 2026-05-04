@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Set-Location \"c:\\\\Users\\\\kallu\\\\Desktop\\\\german\\\\restaurant-de\"; $job = Start-Job -ScriptBlock { Set-Location \"c:\\\\Users\\\\kallu\\\\Desktop\\\\german\\\\restaurant-de\"; npm run dev }; Start-Sleep 6; Receive-Job $job)",
+      "PowerShell(Set-Location \"c:\\\\Users\\\\kallu\\\\Desktop\\\\german\\\\restaurant-de\"; $job = Start-Job -ScriptBlock { Set-Location \"c:\\\\Users\\\\kallu\\\\Desktop\\\\german\\\\restaurant-de\"; npm run dev }; Start-Sleep 5; Receive-Job $job)",
+      "PowerShell(Start-Process \"http://localhost:5173\")",
+      "PowerShell(Start-Process \"http://localhost:5174\")",
+      "PowerShell(Set-Location \"c:\\\\Users\\\\kallu\\\\Desktop\\\\german\\\\restaurant-de\"; $job = Start-Job -ScriptBlock { Set-Location \"c:\\\\Users\\\\kallu\\\\Desktop\\\\german\\\\restaurant-de\"; npm run dev }; Start-Sleep 5; Receive-Job $job; Start-Process \"http://localhost:5175\")"
+    ]
+  }
+}
